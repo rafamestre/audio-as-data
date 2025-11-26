@@ -1,0 +1,2 @@
+mode,feature_type,num_epochs,batch_size,patience,minimum_duration
+all,wav2vec,50,8,5,1
