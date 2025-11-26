@@ -1,2 +1,3 @@
-mode,feature_type,num_epochs,batch_size,patience,minimum_duration
-all,wav2vec,50,8,5,1
+version https://git-lfs.github.com/spec/v1
+oid sha256:7d76f7fe5f587f7f9e531e1ef346a16d596f9d1a303d00197c470a05d5f8f569
+size 89
