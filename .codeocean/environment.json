@@ -1,0 +1,94 @@
+{
+	"version": 1,
+	"base_image": "registry.codeocean.com/codeocean/py-r:python3.10.12-R4.2.3-IRkernel-ubuntu22.04",
+	"options": {},
+	"installers": {
+		"pip": {
+			"packages": [
+				{
+					"name": "brokenaxes",
+					"version": "0.6.2"
+				},
+				{
+					"name": "krippendorff",
+					"version": "0.8.1"
+				},
+				{
+					"name": "lazy-loader",
+					"version": "0.2"
+				},
+				{
+					"name": "librosa",
+					"version": "0.10.0.post2"
+				},
+				{
+					"name": "matplotlib",
+					"version": "3.7.3"
+				},
+				{
+					"name": "numpy",
+					"version": "1.23.5"
+				},
+				{
+					"name": "pandas",
+					"version": "1.3.4"
+				},
+				{
+					"name": "scikit-learn",
+					"version": "1.6.1"
+				},
+				{
+					"name": "scipy",
+					"version": "1.10.1"
+				},
+				{
+					"name": "seaborn",
+					"version": "0.13.2"
+				},
+				{
+					"name": "soundfile",
+					"version": "0.13.1"
+				},
+				{
+					"name": "soxr",
+					"version": "1.0.0"
+				},
+				{
+					"name": "speechbrain",
+					"version": "1.0.3"
+				},
+				{
+					"name": "torch",
+					"version": "2.6.0"
+				},
+				{
+					"name": "tqdm",
+					"version": "4.67.1"
+				},
+				{
+					"name": "transformers",
+					"version": "4.31.0"
+				}
+			],
+			"options": {},
+			"pre_install_options": {}
+		},
+		"vscode": {
+			"packages": [
+				{
+					"name": "ms-python.python"
+				},
+				{
+					"name": "ms-toolsai.jupyter"
+				},
+				{
+					"name": "reditorsupport.r"
+				},
+				{
+					"name": "saoudrizwan.claude-dev"
+				}
+			],
+			"version": "4.100.3"
+		}
+	}
+}
